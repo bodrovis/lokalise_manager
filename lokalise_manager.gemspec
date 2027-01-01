@@ -34,7 +34,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rubocop-rake', '~> 0.7'
   spec.add_development_dependency 'rubocop-rspec', '~> 3.0'
   spec.add_development_dependency 'simplecov', '~> 1.0'
-  spec.add_development_dependency 'webmock', '~> 5.1'
+  spec.add_development_dependency 'webmock', '~> 6.0'
   spec.metadata = {
     'rubygems_mfa_required' => 'true',
     'bug_tracker_uri' => 'https://github.com/bodrovis/lokalise_manager/issues',
